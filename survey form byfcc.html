@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="css survey form.css">
+</head>
+<body>
+<h1 id="title">Free Code Camp</h1>
+<p id="description">Help us to improve our service...</p>
+<form method="post" action="https://register-demo.freecodecamp.org" id="survey-form">
+<div name="forum">
+<fieldset>
+<label id="name-label">Full Name: <input type="text" id="name" required placeholder="Enter your Full Name"></label>
+<label id="email-label">Email Address: <input type="email" id="email" required placeholder="Enter your E-mail"></label>
+<label id="number-label">Age: <input type="number" id="number" min="13" max="120" required placeholder="Enter your Age"></label>
+</fieldset>
+<fieldset>
+<label>Which describes your current status?</label>
+<select id="dropdown">
+<option id="">Select one</option>
+<option id="1">Employee</option>
+<option id="2">Un-Employed</option>
+<option id="3">Part-time worker</option>
+<option id="4">Student</option>
+</select>
+<label id="recommend">Would you love to recommend this platform to your friend?</label>
+<label for="yes"><input type="radio" name="recc" id="yes" class="inline" checked value="yes">Definitely</label>
+<label for="may-be"><input type="radio" name="recc" id="may-be" class="inline" value="maybe">May be</label>
+<label for="no"><input type="radio" name="recc" id="no" class="inline" value="no">Not sure</label>
+</fieldset>
+<fieldset>
+<label>What's your favourite feature in our Platform?</label>
+<select for="favourite">
+<option>Select one</option>
+<option>Friendly Interface</option>
+<option>Free of Cost</option>
+<option>Hands on experience</option>
+<option>Trending Courses</option>
+<option>Other</option>
+</select>
+<label>What are the things to be improved?</label>
+<label for="experience"><input type="checkbox" name="experience" id="experience" class="inline" value="experience">User Experience</label>
+<label for="design"><input type="checkbox" name="Design" id="design" class="inline" value="design">UX and Design</label>
+<label for="courses"><input type="checkbox" name="Courses" id="courses" class="inline" value="Courses">Course Explanation</label>
+<label for="others"><input type="checkbox" name="others" id="others" class="inline" value="other">Other(Say in Comments)</label>
+</fieldset>
+<fieldset>
+<label for="comments">Comments: <textarea id="comments" name="comments" placeholder="Any Suggestions..."></textarea></label>
+</fieldset>
+</div>
+<input id="submit" class="submit" type="submit" action="WWW.freecodecamp.com">
+</form>
+</body>
+<footer>
+<p> No Copyright</p>
+<p>Visit <a href="www.freecodecamp.com">our website</a></p>
+</footer>
+</html>

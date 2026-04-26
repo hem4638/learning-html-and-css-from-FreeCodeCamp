@@ -1,0 +1,55 @@
+CSS
+h1, p {
+text-align:center;
+margin-top:-0.2em;
+margin-bottom: 0.2em;
+}
+h1 {
+font-size:46px;
+width:100%;
+}
+p{
+font-size:20px;
+}
+body {
+padding:15px;
+width:85%;
+background-color:RGBA(255,150,70,80%);
+}
+fieldset {
+border-width: 0 0 0.1em 0;
+border-color:rgb(0 0 0);
+text-color:(220,220,220);
+}
+div {
+background-color:RGBA(220,220,205,50%);
+}
+
+label {
+display: block;
+margin-top:0.5em;
+}
+
+input, select,textarea {
+width:100%;
+background-color:RGBA(255,255,255,80%);
+border-width:0.05em;
+}
+.inline {
+width:unset;
+}
+select {
+margin-bottom:0.2em;
+margin-top:0.5em;
+}
+.submit {
+margin-top:1em;
+height:20px;
+background-color:rgba(0,90,200,80%);
+color:RGB(255,255,255);
+border:0.1em solid RGB(0,0,0);
+}
+
+footer {
+margin-top:2rem;
+}
